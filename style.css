@@ -1,0 +1,74 @@
+
+body{
+    color: aliceblue;
+    background-color: black;
+}
+.header{
+    padding:15px 35px 0 35px ;
+    display: flex;
+    column-gap: 74px;
+
+
+}
+
+.header__title{
+    font-size: 64px;
+    font-weight: 400;
+
+}
+.banner-img{
+    width: 100%;
+    
+}
+.container{
+    max-width: 1330px;
+    margin: 0 auto;
+   
+}
+.banner-text{
+    font-size: 24px;
+    font-weight: 400px;
+    margin-top: 100px;
+}
+   
+
+.character-luffy{
+    position: relative ;
+   
+}
+.character{
+    padding-top: 74px;
+    margin: 100px 0;
+   
+}
+.luffy__hat{
+    position: absolute;
+    right: 0;
+    top: 30px;
+    margin-right: 150px;
+}
+.character__title{
+    text-align: center;
+    font-size: 96px;
+    font-weight: 400;
+}
+.row{
+    display: flex;
+}    
+.col-6{
+    width: 50%  ;
+    padding: 0 10px;
+}
+.character__img{
+    width: 100%;
+}
+.luffy-text{
+    margin-top: 150px;
+}
+.character-text{
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 52px;
+}
+
+
